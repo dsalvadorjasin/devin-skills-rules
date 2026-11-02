@@ -1,0 +1,19 @@
+{
+  "name": "central-standards",
+  "version": "0.1.0",
+  "description": "Umbrella plugin for the central skills-and-rules repo: installing it pulls in every plugin under plugins/.",
+  "author": { "name": "David Salvador-Jasin" },
+  "keywords": ["devin", "plugin", "meta", "central-repo"],
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/dsalvadorjasin/devin-skills-rules.git",
+      "path": "plugins/engineering-baseline"
+    },
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/dsalvadorjasin/devin-skills-rules.git",
+      "path": "plugins/security-guardrails"
+    }
+  ]
+}

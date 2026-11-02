@@ -1,0 +1,7 @@
+{
+  "name": "security-guardrails",
+  "version": "0.1.0",
+  "description": "Security guardrails: secrets-handling and dependency-change rules, plus a dependency-audit skill.",
+  "author": { "name": "David Salvador-Jasin" },
+  "keywords": ["devin", "plugin", "security", "secrets", "dependencies"]
+}

@@ -1,0 +1,9 @@
+{
+  "requiredPlugins": [
+    {
+      "source": "git-subdir",
+      "url": "https://github.com/dsalvadorjasin/devin-skills-rules.git",
+      "path": "plugins/security-guardrails"
+    }
+  ]
+}
