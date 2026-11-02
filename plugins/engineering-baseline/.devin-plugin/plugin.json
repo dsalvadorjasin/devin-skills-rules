@@ -1,0 +1,7 @@
+{
+  "name": "engineering-baseline",
+  "version": "0.1.0",
+  "description": "Baseline engineering standards: an always-on PR convention, Python style and PR checklist rules, plus hello-central (install check) and code-review skills.",
+  "author": { "name": "David Salvador-Jasin" },
+  "keywords": ["devin", "plugin", "engineering", "code-review", "standards"]
+}
