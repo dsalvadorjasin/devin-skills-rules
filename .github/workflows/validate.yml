@@ -1,4 +1,4 @@
-name: Validate template
+name: Validate plugins
 
 on:
   pull_request:
